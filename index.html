@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프로젝트 포트폴리오 · Super-Sub / 보이스피싱 / MES</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --surface:#fff; --text:#16181d; --muted:#5b6270; --line:#e3e6ec;
+    --a1:#1f6feb; --a2:#d6336c; --a3:#0b8a6f; --note:#fff4d6; --noteText:#6b4e00;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0f1115; --surface:#181b21; --text:#eceef2; --muted:#9aa3b2; --line:#2a2e37;
+      --a1:#5b9bff; --a2:#ff6b9d; --a3:#3fd1ae; --note:#3a2f10; --noteText:#f3d98b;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.65 -apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+  a{color:var(--c,var(--a1))}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+  header.hero{padding:56px 0 28px}
+  .hero h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px);letter-spacing:-.02em}
+  .hero p{margin:0;color:var(--muted);max-width:62ch}
+  nav.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  nav.chips a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;
+    color:var(--text);text-decoration:none;font-size:14px;background:var(--surface)}
+  nav.chips a:hover{border-color:var(--a1)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 40px}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;
+    border-top:4px solid var(--c)}
+  .card h2{margin:0 0 4px;font-size:20px}
+  .tag{font-size:12px;color:var(--c);font-weight:700;letter-spacing:.04em}
+  .card p{color:var(--muted);margin:10px 0}
+  .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .stack span{font-size:12px;padding:2px 9px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+  .s1{--c:var(--a1)} .s2{--c:var(--a2)} .s3{--c:var(--a3)}
+  section{margin:0 0 44px}
+  section h3{font-size:22px;margin:0 0 6px;border-left:4px solid var(--c);padding-left:10px}
+  section h4{font-size:15px;margin:20px 0 8px;color:var(--muted)}
+  section .lead{color:var(--muted);margin:0 0 16px}
+  .flow{display:flex;flex-wrap:wrap;gap:10px}
+  .step{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px}
+  .step b{display:block;color:var(--c);font-size:13px;margin-bottom:4px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .stat strong{display:block;font-size:24px;color:var(--c);line-height:1.2}
+  .stat span{font-size:13px;color:var(--muted)}
+  ul.feat{margin:0;padding-left:18px} ul.feat li{margin:5px 0}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;font-size:14px}
+  .links a{padding:5px 12px;border:1px solid var(--c);border-radius:8px;text-decoration:none}
+  .links a:hover{background:var(--c);color:var(--surface)}
+  table.res{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  table.res th,table.res td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  table.res th{font-size:12px;color:var(--muted);background:var(--bg)}
+  table.res td:first-child{white-space:nowrap;font-weight:600}
+  @media(max-width:700px){table.res td:first-child{white-space:normal}}
+  .note{background:var(--note);color:var(--noteText);border-radius:10px;padding:10px 14px;font-size:14px;margin:14px 0}
+  .team{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  @media(max-width:700px){.team{grid-template-columns:repeat(2,1fr)}}
+  .team div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px}
+  .team b{display:block}
+  footer{padding:24px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>프로젝트 포트폴리오</h1>
+  <p>팀 프로젝트 Super-Sub, 개인 프로젝트 보이스피싱 탐지와 Mini MES를 한 장에 정리했습니다.</p>
+  <nav class="chips">
+    <a href="#supersub">Super-Sub</a>
+    <a href="#voice">보이스피싱</a>
+    <a href="#mes">MES</a>
+  </nav>
+</header>
+
+<div class="grid">
+  <article class="card s1">
+    <span class="tag">TEAM · 4인</span>
+    <h2>Super-Sub</h2>
+    <p>멀티모달 용병 스카우팅 플랫폼. 선수 영상을 분석해 루브릭 기반으로 실력을 검증하고 근거를 제시합니다.</p>
+    <div class="stack"><span>Flutter</span><span>Next.js</span><span>FastAPI</span><span>K3s</span><span>AI 에이전트</span></div>
+    <div class="links"><a href="https://supersub-ai.com">서비스 사이트</a><a href="https://dev.supersub-ai.com">문서 사이트</a><a href="#supersub">상세 ↓</a></div>
+  </article>
+  <article class="card s2">
+    <span class="tag">SOLO</span>
+    <h2>보이스피싱 탐지·대응</h2>
+    <p>통화·문자·메일의 사기 징후를 실시간으로 탐지하고 위험도를 매기는 시스템. 가상 RFP를 받아 제안·설계·구현·테스트 계획까지 1인이 수행했습니다.</p>
+    <div class="stack"><span>FastAPI</span><span>Ollama</span><span>pgvector</span><span>MCP</span><span>k3s</span></div>
+    <div class="links"><a href="https://github.com/pmhllll12/voice-phishing-detector">GitHub</a><a href="#voice">상세 ↓</a></div>
+  </article>
+  <article class="card s3">
+    <span class="tag">SOLO</span>
+    <h2>Mini MES</h2>
+    <p>생산 실적·설비 가동률(OEE)·품질 이력을 수집·집계하는 미니 제조실행시스템. 실서버에서 운영 중입니다.</p>
+    <div class="stack"><span>FastAPI</span><span>PostgreSQL</span><span>Helm</span><span>Terraform</span><span>Grafana</span></div>
+    <div class="links"><a href="https://mes.pmhllll12.cloud">라이브 사이트</a><a href="https://pmhllll12.github.io/mini-mes/">프로젝트 페이지</a><a href="#mes">상세 ↓</a></div>
+  </article>
+</div>
+
+<!-- ============ Super-Sub ============ -->
+<section id="supersub" class="s1">
+  <h3>Super-Sub</h3>
+  <p class="lead">영상 업로드부터 등급 판정·리포트까지 한 흐름으로 이어지는 스카우팅 서비스. 개발 기간 2026.08.20 ~ 2026.10.27 (10주). 이 프로젝트에서 백엔드·DB 작업에 참여했습니다.</p>
+  <div class="flow">
+    <div class="step"><b>1 · 영상 업로드</b>선수가 클립을 올리고 공개합니다.</div>
+    <div class="step"><b>2 · 분석 파이프라인</b>검출·포즈 추정 등 전처리를 거칩니다.</div>
+    <div class="step"><b>3 · 루브릭 판정</b>AI 에이전트가 등급과 근거 문장을 만듭니다.</div>
+    <div class="step"><b>4 · 매칭</b>팀이 용병을 검색하고 지원을 받습니다.</div>
+  </div>
+  <div class="links"><a href="https://supersub-ai.com">서비스 사이트</a><a href="https://dev.supersub-ai.com">개발 문서 사이트</a></div>
+  <h4>팀 구성</h4>
+  <div class="team">
+    <div><b>박민호</b>PM · 일정·QA</div>
+    <div><b>백성검</b>프론트·웹</div>
+    <div><b>정어진</b>백엔드·파이프라인</div>
+    <div><b>정상호</b>AI 에이전트</div>
+  </div>
+</section>
+
+<!-- ============ 보이스피싱 ============ -->
+<section id="voice" class="s2">
+  <h3>보이스피싱 실시간 탐지 및 대응 시스템</h3>
+  <p class="lead">AI 데이터센터·AI 인프라 엔지니어 직무를 겨냥한 개인 포트폴리오. 금융감독원 산하 금융사기대응센터가 낸 가상 RFP를 기준으로 제안 → 요구사항·설계 → 구현 → 테스트 계획을 1인이 수행했습니다.</p>
+
+  <div class="stats">
+    <div class="stat"><strong>F-01~07</strong><span>기능 요구 7건, 2026-08-31 최소 1차 구현·로컬 검증</span></div>
+    <div class="stat"><strong>N-01~06</strong><span>비기능 요구 6건 동일 시점 검증</span></div>
+    <div class="stat"><strong>pytest 233개</strong><span>PR마다 CI에서 자동 실행</span></div>
+    <div class="stat"><strong>4종</strong><span>RFP·요구사항·설계·테스트 계획서</span></div>
+  </div>
+
+  <h4>처리 흐름</h4>
+  <div class="flow">
+    <div class="step"><b>1 · 입력</b>통화 텍스트, 문자, Gmail 수신 메일</div>
+    <div class="step"><b>2 · 분석</b>로컬 LLM(EXAONE 3.5 2.4B)이 JSON 스키마 출력으로 위험도 0~100 산출</div>
+    <div class="step"><b>3 · 보강</b>유사 사례 검색, 딥페이크 음성 검사, 채널 간 연계 분석</div>
+    <div class="step"><b>4 · 대응</b>설명 생성, 대시보드 표시, 신고 접수(모의)</div>
+  </div>
+
+  <h4>주요 기능</h4>
+  <ul class="feat">
+    <li>통화 텍스트 분석·위험도 산출: 로컬 LLM(Ollama), 실패 시 키워드 규칙으로 대체</li>
+    <li>유사 사례 매칭: ko-sroberta 임베딩 + 코사인 유사도 (합성 사례 10건 기준)</li>
+    <li>딥페이크 음성 검사: 오픈소스 wav2vec2 기반 스푸핑 탐지 모델 적용</li>
+    <li>채널 간 연계(2026-09-02): 통화·문자·메일을 엮어 다단계 공격 판단</li>
+    <li>Gmail 폴링: 수신 메일을 같은 분석 경로에 태우고 라벨로 처리 완료 표시</li>
+    <li>역방향 신원 확인 PoC: 기관 직원이 먼저 신원을 증명하는 방식 (모의 프로토타입, 실제 모바일 신분증 연동 아님)</li>
+    <li>감사 로그: Postgres 트리거로 UPDATE·DELETE 차단</li>
+    <li>Next.js 대시보드: 탐지 목록, 위험도 분포, 유형별 통계, 분석 폼</li>
+  </ul>
+
+  <h4>측정 결과</h4>
+  <table class="res">
+    <tr><th>항목</th><th>결과</th><th>비고</th></tr>
+    <tr><td>딥보이스 탐지 보정</td><td>재현율 0% → 7/8, 오탐 2/8</td><td>실측 16건(합성 8 + 실발화 8)으로 임계값 재보정</td></tr>
+    <tr><td>탐지 모델 교체(v2)</td><td>재현율 3/8 → 8/8</td><td>공개 모델 2종 비교 후 wav2vec2 기반 채택</td></tr>
+    <tr><td>일반화 검증</td><td>전체 47/48 (97.9%)</td><td>홀드아웃 48건. 처음 보는 TTS 엔진·한국어 실발화 각 12/12</td></tr>
+    <tr><td>응답시간(순차)</td><td>평균 2.11초 · p95 2.81초</td><td>SLA 5초 충족</td></tr>
+    <tr><td>응답시간(동시 4건)</td><td>평균 8.75초 · p95 18.86초</td><td>94.9%가 SLA 위반. GPU 1장 공유가 병목</td></tr>
+    <tr><td>동시성 개선 시도</td><td>꼬리 지연 30~40% 개선, 최대 22.1초 → 11~14초대</td><td>평균 8.1~8.3초·위반율 96~99%는 그대로라 병목이 소프트웨어가 아닌 GPU 용량임을 확정</td></tr>
+    <tr><td>개인정보 마스킹</td><td>정밀도 0.615 → 1.0, 재현율 0.727</td><td>라벨 28건. 오탐 단어 10개를 블록리스트로 제외</td></tr>
+    <tr><td>채널 간 연계</td><td>65점 → 80점(HIGH)</td><td>12분 전 문자와 같은 계좌번호 공유 시. 대시보드 경로 95 → 100점</td></tr>
+    <tr><td>역방향 신원확인 PoC</td><td>서버 평균 0.180ms · 직접 p95 1.33ms · API 경유 p95 11.03ms</td><td>검증 200건, i7-8700 (이전 측정은 p95 1.21ms / 9.44ms)</td></tr>
+    <tr><td>GPU 사용</td><td>임베딩 약 431MB + LLM 약 1.87GB</td><td>RTX 3050 8GB에서 동시 서빙, 여유 약 4GB</td></tr>
+    <tr><td>모델 추론</td><td>콜드스타트 2.47초 · 추론 1건 0.54초(CPU)</td><td>wav2vec2 기반 94.6M 파라미터</td></tr>
+    <tr><td>테스트 데이터</td><td>합성 통화 32건 · 유사 사례 13건</td><td>신종 수법 3건(원격제어 앱, 가짜 검·경 앱, 가족 사칭 딥보이스) 반영</td></tr>
+  </table>
+
+  <h4>발견하고 고친 문제</h4>
+  <ul class="feat">
+    <li>동기 블로킹 호출이 이벤트 루프를 막아 요청이 한 번에 하나씩만 처리되던 버그 → <code>run_in_threadpool</code> + 세마포어로 수정</li>
+    <li>postgres 재기동 후 커넥션이 끊긴 채 남아 <code>/ready</code>가 계속 실패 → 3곳에 재연결 로직 추가, 자동 복구까지 라이브 검증</li>
+    <li>채널 연계 가산점 조건이 <code>matches</code>만 보고 Safe Browsing 단독 탐지를 놓치던 회귀를 mcp-server와 api 양쪽에서 발견해 수정</li>
+    <li>비용: AWS EC2(t3.large) 24/7 기준 월 약 $60 → Oracle Cloud Always Free로 전환 결정 (전환 자체는 진행 전)</li>
+  </ul>
+
+  <h4>외부 연동</h4>
+  <ul class="feat">
+    <li>Google Safe Browsing: 악성 URL이 확인되면 +40점(채널 연계 가산점과 별도 축). 공식 테스트 악성 URL을 <code>MALWARE</code>로 탐지</li>
+    <li>RBAC: VIEWER / HANDLER / ADMIN 3단계, 원문은 ADMIN 응답에만 노출</li>
+    <li>2026 모바일신분증 아이디어 공모전 제출용으로 역방향 신원확인 PoC(모의 시제품) 제작: Ed25519 서명 자격증명, 6자리 일회용 코드(TTL 180초), IP별 10분 5회 실패 시 429</li>
+  </ul>
+
+  <h4>설계</h4>
+  <p>frontend(Next.js) → api(FastAPI) → mcp-server → postgres+pgvector / Ollama. rag-worker가 유사 사례를 검색하고 Prometheus·Grafana로 관측합니다. 각 Python 앱은 헥사고날 구조(domain / application / infrastructure)입니다. 2026-09-07 로컬 오케스트레이션을 docker compose에서 WSL2 위 k3s로 옮겼습니다.</p>
+
+  <div class="stack">
+    <span>Python</span><span>FastAPI</span><span>Next.js</span><span>PostgreSQL + pgvector</span><span>Ollama</span><span>sentence-transformers</span><span>faster-whisper</span><span>wav2vec2</span><span>MCP</span><span>gRPC</span><span>Prometheus · Grafana</span><span>k3s · Kustomize</span><span>GitHub Actions</span>
+  </div>
+
+  <div class="note">한계: 신고 접수(F-07)는 모의 구현이고 실제 112 연동은 없습니다. 유사 사례 말뭉치는 합성 데이터이며, 대시보드는 localhost에서만 돌아갑니다. 실배포는 Oracle Cloud로 옮기기로 한 상태입니다.</div>
+
+  <div class="links">
+    <a href="https://github.com/pmhllll12/voice-phishing-detector">GitHub 저장소</a>
+    <a href="https://github.com/pmhllll12/voice-phishing-detector/blob/master/docs/RFP.md">RFP</a>
+    <a href="https://github.com/pmhllll12/voice-phishing-detector/blob/master/docs/requirements.md">요구사항정의서</a>
+    <a href="https://github.com/pmhllll12/voice-phishing-detector/blob/master/docs/design.md">설계서</a>
+    <a href="https://github.com/pmhllll12/voice-phishing-detector/blob/master/docs/test-plan.md">시험계획서</a>
+    <a href="https://github.com/pmhllll12/voice-phishing-detector/blob/master/docs/poc-mobile-id.md">신원확인 PoC</a>
+  </div>
+  <p class="lead" style="margin-top:12px">공개 라이브 사이트는 없습니다. 대시보드는 localhost에서만 돌아갑니다.</p>
+</section>
+
+<!-- ============ MES ============ -->
+<section id="mes" class="s3">
+  <h3>Mini MES</h3>
+  <p class="lead">제조 현장에서 수율 데이터와 가공 품질 관리를 다룬 경험을 바탕으로, 인프라와 배포 자동화를 처음부터 설계해 보려고 만든 개인 프로젝트입니다. Docker Compose → K3s/Helm → Terraform → CI/CD 순으로 단계를 밟아 7주 로드맵을 마쳤고, 2026-10-02부터 실서버에서 운영 중입니다.</p>
+
+  <div class="stats">
+    <div class="stat"><strong>7주</strong><span>로드맵 완료 (2026.09~)</span></div>
+    <div class="stat"><strong>F1 0.959</strong><span>이상 탐지 v2, 가상 데이터 1,500행 (v1은 0.525)</span></div>
+    <div class="stat"><strong>26 / 26</strong><span>열화(drift) 에피소드 감지 (기존 규칙 21/26)</span></div>
+    <div class="stat"><strong>13 / 13</strong><span>자연어 질의 평가 통과 (Gemini, 평균 4.7초)</span></div>
+  </div>
+
+  <h4>처리 흐름</h4>
+  <div class="flow">
+    <div class="step"><b>1 · 수집</b>시뮬레이터가 FastAPI 적재 API로 생산 로그·품질 이벤트 전송</div>
+    <div class="step"><b>2 · 저장</b>PostgreSQL 16에 적재</div>
+    <div class="step"><b>3 · 탐지</b>anomaly-worker가 Isolation Forest + robust z-score로 급변·열화 경보</div>
+    <div class="step"><b>4 · 조회·관측</b>OEE·불량 집계 API, 자연어 질의, Prometheus·Grafana, Discord 알림</div>
+  </div>
+
+  <h4>주요 기능</h4>
+  <ul class="feat">
+    <li>REST API: 생산 로그·품질 이벤트 적재, 설비별·다설비 OEE(가동률 × 양품률), 불량 요약, 일일 리포트(K8s CronJob), CSV 내보내기</li>
+    <li>이상 탐지(예지 보전): 설비별 모델, 급변 경보와 열화 경보 두 종류</li>
+    <li>자연어 질의 <code>POST /query</code>: LLM이 읽기 전용 도구를 호출하고 근거(도구·인자·결과)와 함께 답함. SQL은 생성하지 않음. Claude·Gemini 지원</li>
+    <li>실데이터: KAMP 정밀가공 품질보증 AI 데이터셋(1,085행 × 43열, 불량 99건)을 적재해 API와 자연어 질의로 조회</li>
+    <li>GitHub Actions CI: ruff, pytest, helm lint, 멀티 아키텍처 이미지 빌드(GHCR)</li>
+  </ul>
+
+  <h4>인프라</h4>
+  <p>Terraform으로 만든 Oracle Cloud ARM VM(오사카) 위에 K3s와 Helm 차트로 배포하고, Cloudflare Tunnel로 공개합니다. 단일 노드(1 OCPU / 6GB)입니다.</p>
+
+  <div class="stack">
+    <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL 16</span><span>scikit-learn</span><span>Docker Compose</span><span>K3s · Helm</span><span>Terraform (OCI)</span><span>Cloudflare Tunnel</span><span>Prometheus · Grafana</span><span>GitHub Actions</span><span>Claude · Gemini API</span>
+  </div>
+
+  <div class="note">한계: 설비 데이터는 시뮬레이션이고 실데이터는 KAMP 3일치(장비 1대)뿐입니다. 위 F1·감지율은 가상 데이터 기준이라 실제 설비 성능이 아닙니다. KAMP에서는 비지도 점수가 AUC 약 0.59로 약했고, 지도 학습은 AUC 0.988~0.997이었지만 일반화는 확인하지 못했습니다.</div>
+
+  <div class="links">
+    <a href="https://mes.pmhllll12.cloud">라이브 데모</a>
+    <a href="https://youtu.be/lURO3deVYwU">시연 영상 (1분 42초)</a>
+    <a href="https://pmhllll12.github.io/mini-mes/">프로젝트 페이지</a>
+    <a href="https://github.com/pmhllll12/mini-mes">GitHub 저장소</a>
+  </div>
+</section>
+
+<footer>© Portfolio · 2026 · 수치는 각 프로젝트 README 기준</footer>
+</div>
+</body>
+</html>
